@@ -5,9 +5,15 @@
 Led by Pavan Kumar Potluri, a VFX Supervisor with 21 years in film, seven of them at **Sony Pictures Imageworks**
 (*The Amazing Spider-Man 2, Edge of Tomorrow, Men in Black 3, Watchmen*).
 
-### Tools for Windows
+### Painting Studio: turn a picture into a moving shot
 
-One payment, no subscription.
+[![Painting Studio: a camera moves through a still photograph](painting-studio.gif)](https://pa1potluri.github.io/tools/#painting-studio)
+
+For photographs, paintings and concept art. Windows, no graphics card needed. One payment, no subscription.
+
+**[See Painting Studio, ₹1,999 / $49](https://pa1potluri.github.io/tools/#painting-studio)**
+
+### All our tools for Windows
 
 | Tool | What it does | India | Abroad |
 |---|---|---|---|
@@ -16,7 +22,7 @@ One payment, no subscription.
 | Paper Cut Studio | Animates layered paper art | ₹999 | [$25](https://pa1potluri.itch.io/paper-cut-studio) |
 | Step Narrator | Turns your clicks into tutorial narration and subtitles | ₹499 | [$15](https://pa1potluri.itch.io/step-narrator) |
 
-**[See the tools, or buy in India by UPI](https://pa1potluri.github.io/tools/)**
+In India you can [buy by UPI on our website](https://pa1potluri.github.io/tools/).
 
 ### Books
 
