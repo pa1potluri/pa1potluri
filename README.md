@@ -28,6 +28,10 @@ In India you can [buy by UPI on our website](https://pa1potluri.github.io/tools/
 
 Picture books from Indian villages and old stories, on sale on Amazon. **[See the books](https://pa1potluri.github.io/pkp-books/)**
 
+[<img src="naga-teaser.jpg" width="220" alt="Naga &amp; Nagini: A Love Story, 30-second teaser">](https://pa1potluri.github.io/pkp-books/#naga)
+
+**Naga & Nagini: A Love Story.** [Watch the 30-second teaser](https://pa1potluri.github.io/pkp-books/#naga)
+
 ### Mentorship
 
 [The Supervisor's Eye](https://pa1potluri.github.io/school/): a four-week, one-to-one compositing mentorship. Five artists at a time.
